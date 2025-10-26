@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathways to Prosperity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <!-- Header -->
+    <header id="header" class="sticky top-0 z-50 transition-all duration-300 bg-white/80 shadow-md backdrop-blur-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-blue-700" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 19.5C4 20.3284 4.67157 21 5.5 21H18.5C19.3284 21 20 20.3284 20 19.5V7.0528C20 5.4243 18.288 4.34391 16.8174 5.08051L12.7174 7.08051C12.2691 7.2902 11.7309 7.2902 11.2826 7.08051L7.18261 5.08051C5.71201 4.34391 4 5.4243 4 7.0528V19.5Z" fill="currentColor"/>
+                        <path d="M12 7.5L18 5V19.5H12V7.5Z" fill="white" opacity="0.8"/>
+                        <path d="M12 7.5L6 5V19.5H12V7.5Z" fill="white" opacity="0.6"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C9.23858 2 7 4.23858 7 7C7 10.3137 12 15 12 15C12 15 17 10.3137 17 7C17 4.23858 14.7614 2 12 2ZM12 9C10.8954 9 10 8.10457 10 7C10 5.89543 10.8954 5 12 5C13.1046 5 14 5.89543 14 7C14 8.10457 13.1046 9 12 9Z" fill="#fbbf24" />
+                    </svg>
+                    <span class="ml-3 text-xl font-bold text-gray-800">Pathways to Prosperity</span>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Our Mission</a>
+                    <a href="#services" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Services</a>
+                    <a href="#partners" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Partners</a>
+                    <a href="#contact" class="px-4 py-2 bg-blue-700 text-white rounded-md hover:bg-blue-800 transition-colors font-semibold">Contact</a>
+                </nav>
+                <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-blue-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 text-gray-600 hover:text-blue-700 font-medium">Our Mission</a>
+                <a href="#services" class="block px-3 py-2 text-gray-600 hover:text-blue-700 font-medium">Services</a>
+                <a href="#partners" class="block px-3 py-2 text-gray-600 hover:text-blue-700 font-medium">Partners</a>
+                <a href="#contact" class="block px-3 py-2 bg-blue-700 text-white rounded-md font-semibold text-center">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-white pt-16 pb-20 lg:pt-24 lg:pb-28">
+        <div class="absolute inset-0">
+            <img class="w-full h-full object-cover" src="https://picsum.photos/1600/900?grayscale&blur=2" alt="Community gathering">
+            <div class="absolute inset-0 bg-gray-600 mix-blend-multiply" aria-hidden="true"></div>
+        </div>
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl fade-in">
+                Building Brighter Futures, Together.
+            </h1>
+            <p class="mt-6 max-w-2xl mx-auto text-xl text-gray-200 fade-in">
+                Pathways to Prosperity is your community hub for educational support and family wellness in San Antonio.
+            </p>
+            <div class="mt-10 max-w-sm mx-auto sm:max-w-none sm:flex sm:justify-center fade-in">
+                <div class="space-y-4 sm:space-y-0 sm:mx-auto sm:inline-grid sm:grid-cols-1 sm:gap-5">
+                    <a href="#services" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-blue-700 hover:bg-blue-800 sm:px-10 transition-colors">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-50 py-20 sm:py-24 fade-in">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-base font-semibold text-blue-700 uppercase tracking-wider">Our Mission</h2>
+                <p class="mt-2 text-3xl font-extrabold text-gray-900 tracking-tight sm:text-4xl">
+                    A Dual Approach to Community Empowerment
+                </p>
+                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
+                    We believe that true prosperity is built on a foundation of education and well-being. Our goals are interconnected to create lasting change.
+                </p>
+            </div>
+
+            <div class="mt-16 grid gap-12 lg:grid-cols-2 lg:gap-x-16 lg:gap-y-12">
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-700 text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                            <path d="M12 14.25c-2.485 0-4.5-2.015-4.5-4.5s2.015-4.5 4.5-4.5 4.5 2.015 4.5 4.5-2.015 4.5-4.5 4.5zm0 0v6m0-6h6m-6 0H6" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6h-4.5a1.5 1.5 0 01-1.5-1.5v-4.5a6 6 0 00-6 6c0 3.314 2.686 6 6 6z" />
+                        </svg>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="text-lg leading-6 font-bold text-gray-900">1. Improve Academic Outcomes</h3>
+                        <p class="mt-2 text-base text-gray-500">
+                            By providing free, high-quality tutoring, mentorship, and college readiness services, we aim to unlock the full potential of youth in San Antonio's low-income communities, paving the way for academic success and future opportunities.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-700 text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                        </svg>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="text-lg leading-6 font-bold text-gray-900">2. Address Poverty in Parallel</h3>
+                        <p class="mt-2 text-base text-gray-500">
+                            We recognize that students cannot thrive if their basic needs aren't met. By offering integrated access to medical clinics, food pantries, and counseling, we address the systemic challenges of poverty that impact brain development and academic performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-white py-20 sm:py-24 fade-in">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-base font-semibold text-blue-700 uppercase tracking-wider">What We Offer</h2>
+                <p class="mt-2 text-3xl font-extrabold text-gray-900 tracking-tight sm:text-4xl">
+                    Integrated Support for Your Family
+                </p>
+                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
+                    All services are provided in one convenient community hub, free of charge.
+                </p>
+            </div>
+
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-gray-800 text-center mb-8">Educational Support</h3>
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Service Card 1 -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-10 w-10 text-blue-700">
+                                <path d="M12 14.25c-2.485 0-4.5-2.015-4.5-4.5s2.015-4.5 4.5-4.5 4.5 2.015 4.5 4.5-2.015 4.5-4.5 4.5zm0 0v6m0-6h6m-6 0H6" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6h-4.5a1.5 1.5 0 01-1.5-1.5v-4.5a6 6 0 00-6 6c0 3.314 2.686 6 6 6z" />
+                            </svg>
+                        </div>
+                        <div class="mt-4 flex-grow">
+                            <h4 class="text-lg font-bold text-gray-900">Tutoring</h4>
+                            <p class="mt-2 text-gray-600">Personalized academic support for students in various subjects to boost confidence and grades.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-10 w-10 text-blue-700">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m-7.283-2.72c-2.486 0-4.5-2.015-4.5-4.5s2.014-4.5 4.5-4.5 4.5 2.015 4.5 4.5-2.014 4.5-4.5 4.5zm4.5 1.054a3.75 3.75 0 00-3.75-3.75H8.25a3.75 3.75 0 00-3.75 3.75v.038c0 .26.012.515.034.764a3 3 0 004.682 2.72m-7.283-2.72a9.094 9.094 0 013.742-.479" />
+                            </svg>
+                        </div>
+                        <div class="mt-4 flex-grow">
+                            <h4 class="text-lg font-bold text-gray-900">Mentorship</h4>
+                            <p class="mt-2 text-gray-600">Connecting youth with positive role models to guide them through personal and academic challenges.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-10 w-10 text-blue-700">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18zM3.75 9h16.5m-16.5 6h16.5m-14.25-6a13.48 13.48 0 011.5 0m11.25 0c.42 0 .835-.02 1.248-.057M3.75 15c.413-.037.828-.057 1.248-.057m11.25 0a13.48 13.48 0 001.5 0M4.998 15a13.48 13.48 0 011.5 0" />
+                            </svg>
+                        </div>
+                        <div class="mt-4 flex-grow">
+                            <h4 class="text-lg font-bold text-gray-900">College Readiness</h4>
+                            <p class="mt-2 text-gray-600">Comprehensive workshops and guidance on college applications, financial aid, and test preparation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20">
+                <h3 class="text-2xl font-bold text-gray-800 text-center mb-8">Community Wellness</h3>
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Service Card 4 -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-10 w-10 text-green-700">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                            </svg>
+                        </div>
+                        <div class="mt-4 flex-grow">
+                            <h4 class="text-lg font-bold text-gray-900">Medical Clinics</h4>
+                            <p class="mt-2 text-gray-600">Access to basic healthcare services, check-ups, and wellness resources for the whole family.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 5 -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-10 w-10 text-green-700">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 16.5c0 .621-.504 1.125-1.125 1.125H4.125A1.125 1.125 0 013 16.5V7.875c0-.621.504-1.125 1.125-1.125h15.75A1.125 1.125 0 0121 7.875v8.625z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.875v8.625A1.125 1.125 0 0119.875 17.625H4.125A1.125 1.125 0 013 16.5V7.875m18 0l-9 6-9-6m18 0h-3.375a1.125 1.125 0 01-1.125-1.125V3.375c0-.621-.504-1.125-1.125-1.125H9.375A1.125 1.125 0 008.25 3.375v3.375c0 .621-.504 1.125-1.125 1.125H3.75m17.25 0H3.75" />
+                            </svg>
+                        </div>
+                        <div class="mt-4 flex-grow">
+                            <h4 class="text-lg font-bold text-gray-900">Food Pantries</h4>
+                            <p class="mt-2 text-gray-600">Providing nutritious food and groceries to families facing food insecurity.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 6 -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-10 w-10 text-green-700">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193l-3.72-2.078v-4.286l3.72 2.078zm-12.75 0c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193l-3.72-2.078v-4.286l3.72 2.078z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75h.008v.008H12v-.008zM12 15h.008v.008H12v-.008zM12 11.25h.008v.008H12v-.008zM12 7.5h.008v.008H12V7.5z" />
+                            </svg>
+                        </div>
+                        <div class="mt-4 flex-grow">
+                            <h4 class="text-lg font-bold text-gray-900">Counseling</h4>
+                            <p class="mt-2 text-gray-600">Confidential mental health support and counseling services for individuals and families.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="bg-gray-50 py-20 sm:py-24 fade-in">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 tracking-tight sm:text-4xl">
+                    Proudly Partnering With
+                </h2>
+                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
+                    We collaborate with leading organizations across Texas to maximize our impact.
+                </p>
+            </div>
+            <div class="mt-12">
+                <div class="flow-root">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                        <div class="flex justify-center items-center p-4 bg-white rounded-lg shadow-sm">
+                            <img class="h-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" src="https://picsum.photos/200/100?random=1" alt="Partner Logo 1">
+                        </div>
+                        <div class="flex justify-center items-center p-4 bg-white rounded-lg shadow-sm">
+                            <img class="h-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" src="https://picsum.photos/200/100?random=2" alt="Partner Logo 2">
+                        </div>
+                        <div class="flex justify-center items-center p-4 bg-white rounded-lg shadow-sm">
+                            <img class="h-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" src="https://picsum.photos/200/100?random=3" alt="Partner Logo 3">
+                        </div>
+                        <div class="flex justify-center items-center p-4 bg-white rounded-lg shadow-sm">
+                            <img class="h-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" src="https://picsum.photos/200/100?random=4" alt="Partner Logo 4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white fade-in">
+        <div class="container mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="xl:grid xl:grid-cols-3 xl:gap-8">
+                <div class="space-y-8 xl:col-span-1">
+                    <div class="flex items-center">
+                        <svg class="h-10 w-10 text-blue-700" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 19.5C4 20.3284 4.67157 21 5.5 21H18.5C19.3284 21 20 20.3284 20 19.5V7.0528C20 5.4243 18.288 4.34391 16.8174 5.08051L12.7174 7.08051C12.2691 7.2902 11.7309 7.2902 11.2826 7.08051L7.18261 5.08051C5.71201 4.34391 4 5.4243 4 7.0528V19.5Z" fill="currentColor"/>
+                            <path d="M12 7.5L18 5V19.5H12V7.5Z" fill="white" opacity="0.8"/>
+                            <path d="M12 7.5L6 5V19.5H12V7.5Z" fill="white" opacity="0.6"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C9.23858 2 7 4.23858 7 7C7 10.3137 12 15 12 15C12 15 17 10.3137 17 7C17 4.23858 14.7614 2 12 2ZM12 9C10.8954 9 10 8.10457 10 7C10 5.89543 10.8954 5 12 5C13.1046 5 14 5.89543 14 7C14 8.10457 13.1046 9 12 9Z" fill="#fbbf24" />
+                        </svg>
+                        <span class="ml-3 text-2xl font-bold">Pathways to Prosperity</span>
+                    </div>
+                    <p class="text-gray-400 text-base">
+                        Empowering San Antonio families through education and wellness.
+                    </p>
+                </div>
+                <div class="mt-12 grid grid-cols-2 gap-8 xl:mt-0 xl:col-span-2">
+                    <div class="md:grid md:grid-cols-2 md:gap-8">
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-200 tracking-wider uppercase">Services</h3>
+                            <ul class="mt-4 space-y-4">
+                                <li><a href="#services" class="text-base text-gray-400 hover:text-white transition-colors">Tutoring</a></li>
+                                <li><a href="#services" class="text-base text-gray-400 hover:text-white transition-colors">Mentorship</a></li>
+                                <li><a href="#services" class="text-base text-gray-400 hover:text-white transition-colors">College Readiness</a></li>
+                            </ul>
+                        </div>
+                        <div class="mt-12 md:mt-0">
+                            <h3 class="text-sm font-semibold text-gray-200 tracking-wider uppercase">Wellness</h3>
+                            <ul class="mt-4 space-y-4">
+                                <li><a href="#services" class="text-base text-gray-400 hover:text-white transition-colors">Medical Clinics</a></li>
+                                <li><a href="#services" class="text-base text-gray-400 hover:text-white transition-colors">Food Pantries</a></li>
+                                <li><a href="#services" class="text-base text-gray-400 hover:text-white transition-colors">Counseling</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="md:grid md:grid-cols-1 md:gap-8">
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-200 tracking-wider uppercase">Contact</h3>
+                            <ul class="mt-4 space-y-4 text-base text-gray-400">
+                                <li>123 Community Way</li>
+                                <li>San Antonio, TX 78205</li>
+                                <li class="hover:text-white transition-colors cursor-pointer">contact@pathways.org</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <p class="text-base text-gray-400 xl:text-center">&copy; <span id="current-year"></span> Pathways to Prosperity. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Scroll effect for header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 10) {
+                header.classList.add('bg-white/80', 'shadow-md', 'backdrop-blur-sm');
+                header.classList.remove('bg-transparent');
+            } else {
+                header.classList.remove('bg-white/80', 'shadow-md', 'backdrop-blur-sm');
+                header.classList.add('bg-transparent');
+            }
+        });
+
+        // Fade-in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        fadeElements.forEach(element => {
+            fadeInObserver.observe(element);
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = document.querySelectorAll('#mobile-menu a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
